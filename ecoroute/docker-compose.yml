@@ -1,0 +1,18 @@
+services:
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
+    volumes: [mongo_data:/data/db]
+  api:
+    build: ./server
+    env_file: .env
+    ports: ["4000:4000"]
+    depends_on: [mongo]
+  web:
+    build: ./client
+    environment:
+      - VITE_API_URL=http://localhost:4000
+    ports: ["5173:5173"]
+    depends_on: [api]
+volumes:
+  mongo_data:

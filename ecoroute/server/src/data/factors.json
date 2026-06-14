@@ -1,0 +1,6 @@
+{
+  "flight":  { "kg_per_km": 0.255, "label": "Domestic flight" },
+  "train":   { "kg_per_km": 0.041, "label": "Indian Railways" },
+  "road":    { "kg_per_km": 0.171, "label": "Car (petrol, avg)" },
+  "bus":     { "kg_per_km": 0.089, "label": "Intercity bus" }
+}
